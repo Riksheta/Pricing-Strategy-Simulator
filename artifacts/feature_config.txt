@@ -1,0 +1,2 @@
+num_features=['Price', 'DiscountPct', 'WeekendShare', 'IsHolidaySeason', 'Month', 'Quarter']
+cat_features=['CountryGroup', 'ProductCategory']
